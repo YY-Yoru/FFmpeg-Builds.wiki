@@ -1,33 +1,33 @@
 # Latest Autobuilds
 
-[linux64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-linux64-nonfree-7.1.tar.xz)
+[linux64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-linux64-nonfree-7.1.tar.xz)
 
-[linux64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-linux64-nonfree-shared-7.1.tar.xz)
+[linux64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-linux64-nonfree-shared-7.1.tar.xz)
 
-[linux64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-linux64-nonfree-shared.tar.xz)
+[linux64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-linux64-nonfree-shared.tar.xz)
 
-[linux64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-linux64-nonfree.tar.xz)
 
-[linuxarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-linuxarm64-nonfree-7.1.tar.xz)
+[linuxarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-linuxarm64-nonfree-7.1.tar.xz)
 
-[linuxarm64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-linuxarm64-nonfree-shared-7.1.tar.xz)
+[linuxarm64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-linuxarm64-nonfree-shared-7.1.tar.xz)
 
-[linuxarm64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-linuxarm64-nonfree-shared.tar.xz)
+[linuxarm64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-linuxarm64-nonfree-shared.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-linuxarm64-nonfree.tar.xz)
 
-[win64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-win64-nonfree-7.1.zip)
+[win64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-win64-nonfree-7.1.zip)
 
-[win64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-win64-nonfree-shared-7.1.zip)
+[win64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-win64-nonfree-shared-7.1.zip)
 
-[win64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-win64-nonfree-shared.zip)
+[win64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-win64-nonfree-shared.zip)
 
-[win64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-win64-nonfree.zip)
+[win64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-win64-nonfree.zip)
 
-[winarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-winarm64-nonfree-7.1.zip)
+[winarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-winarm64-nonfree-7.1.zip)
 
-[winarm64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-n7.1.1-19-g4c78a357d0-winarm64-nonfree-shared-7.1.zip)
+[winarm64-nonfree-shared-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-n7.1.1-19-g4c78a357d0-winarm64-nonfree-shared-7.1.zip)
 
-[winarm64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-winarm64-nonfree-shared.zip)
+[winarm64-nonfree-shared](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-winarm64-nonfree-shared.zip)
 
-[winarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-26-14-34/ffmpeg-N-119714-geda0ac7e5f-winarm64-nonfree.zip)
+[winarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2025-05-27-14-33/ffmpeg-N-119722-gbf6d3dc339-winarm64-nonfree.zip)
