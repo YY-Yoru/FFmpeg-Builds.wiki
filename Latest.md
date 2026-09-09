@@ -1,51 +1,51 @@
 # Latest Autobuilds
 
-[linux64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.0.3-33-g887d4b4919-linux64-nonfree-7.0.tar.xz)
+[linux64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.0.3-33-g887d4b4919-linux64-nonfree-7.0.tar.xz)
 
-[linux64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.1.5-19-g40be1c51b9-linux64-nonfree-7.1.tar.xz)
+[linux64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.1.5-19-g40be1c51b9-linux64-nonfree-7.1.tar.xz)
 
-[linux64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.0.3-44-g322ca5a5dd-linux64-nonfree-8.0.tar.xz)
+[linux64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.0.3-44-g322ca5a5dd-linux64-nonfree-8.0.tar.xz)
 
-[linux64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-nonfree-8.1.tar.xz)
+[linux64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-nonfree-8.1.tar.xz)
 
-[linux64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-N-126456-ge4ed85ab73-linux64-nonfree.tar.xz)
+[linux64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-N-126483-ga8a7a06196-linux64-nonfree.tar.xz)
 
-[linuxarm64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.0.3-33-g887d4b4919-linuxarm64-nonfree-7.0.tar.xz)
+[linuxarm64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.0.3-33-g887d4b4919-linuxarm64-nonfree-7.0.tar.xz)
 
-[linuxarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.1.5-19-g40be1c51b9-linuxarm64-nonfree-7.1.tar.xz)
+[linuxarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.1.5-19-g40be1c51b9-linuxarm64-nonfree-7.1.tar.xz)
 
-[linuxarm64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.0.3-44-g322ca5a5dd-linuxarm64-nonfree-8.0.tar.xz)
+[linuxarm64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.0.3-44-g322ca5a5dd-linuxarm64-nonfree-8.0.tar.xz)
 
-[linuxarm64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.1.2-51-g7ba069f4f1-linuxarm64-nonfree-8.1.tar.xz)
+[linuxarm64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.1.2-51-g7ba069f4f1-linuxarm64-nonfree-8.1.tar.xz)
 
-[linuxarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-N-126456-ge4ed85ab73-linuxarm64-nonfree.tar.xz)
+[linuxarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-N-126483-ga8a7a06196-linuxarm64-nonfree.tar.xz)
 
-[win32-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.0.3-33-g887d4b4919-win32-nonfree-7.0.zip)
+[win32-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.0.3-33-g887d4b4919-win32-nonfree-7.0.zip)
 
-[win32-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.1.5-19-g40be1c51b9-win32-nonfree-7.1.zip)
+[win32-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.1.5-19-g40be1c51b9-win32-nonfree-7.1.zip)
 
-[win32-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.0.3-44-g322ca5a5dd-win32-nonfree-8.0.zip)
+[win32-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.0.3-44-g322ca5a5dd-win32-nonfree-8.0.zip)
 
-[win32-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.1.2-51-g7ba069f4f1-win32-nonfree-8.1.zip)
+[win32-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.1.2-51-g7ba069f4f1-win32-nonfree-8.1.zip)
 
-[win32-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-N-126456-ge4ed85ab73-win32-nonfree.zip)
+[win32-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-N-126483-ga8a7a06196-win32-nonfree.zip)
 
-[win64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.0.3-33-g887d4b4919-win64-nonfree-7.0.zip)
+[win64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.0.3-33-g887d4b4919-win64-nonfree-7.0.zip)
 
-[win64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.1.5-19-g40be1c51b9-win64-nonfree-7.1.zip)
+[win64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.1.5-19-g40be1c51b9-win64-nonfree-7.1.zip)
 
-[win64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.0.3-44-g322ca5a5dd-win64-nonfree-8.0.zip)
+[win64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.0.3-44-g322ca5a5dd-win64-nonfree-8.0.zip)
 
-[win64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.1.2-51-g7ba069f4f1-win64-nonfree-8.1.zip)
+[win64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.1.2-51-g7ba069f4f1-win64-nonfree-8.1.zip)
 
-[win64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-N-126456-ge4ed85ab73-win64-nonfree.zip)
+[win64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-N-126483-ga8a7a06196-win64-nonfree.zip)
 
-[winarm64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.0.3-33-g887d4b4919-winarm64-nonfree-7.0.zip)
+[winarm64-nonfree-7.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.0.3-33-g887d4b4919-winarm64-nonfree-7.0.zip)
 
-[winarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n7.1.5-19-g40be1c51b9-winarm64-nonfree-7.1.zip)
+[winarm64-nonfree-7.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n7.1.5-19-g40be1c51b9-winarm64-nonfree-7.1.zip)
 
-[winarm64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.0.3-44-g322ca5a5dd-winarm64-nonfree-8.0.zip)
+[winarm64-nonfree-8.0](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.0.3-44-g322ca5a5dd-winarm64-nonfree-8.0.zip)
 
-[winarm64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-n8.1.2-51-g7ba069f4f1-winarm64-nonfree-8.1.zip)
+[winarm64-nonfree-8.1](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-n8.1.2-51-g7ba069f4f1-winarm64-nonfree-8.1.zip)
 
-[winarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-07-18-20/ffmpeg-N-126456-ge4ed85ab73-winarm64-nonfree.zip)
+[winarm64-nonfree](https://github.com/YY-Yoru/FFmpeg-Builds/releases/download/autobuild-2026-09-09-17-13/ffmpeg-N-126483-ga8a7a06196-winarm64-nonfree.zip)
